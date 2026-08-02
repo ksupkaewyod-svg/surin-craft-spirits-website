@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Surin Craft Spirits — คราฟต์สปิริตจากข้าวไทยและวัตถุดิบท้องถิ่นสุรินทร์" />
+    <title>Surin Craft Spirits</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Surin Craft Spirits หน้าแรก">
+        <span class="brand-mark">SCS</span>
+        <span>Surin Craft Spirits</span>
+      </a>
+      <button class="menu-button" aria-expanded="false" aria-controls="navigation">เมนู</button>
+      <nav id="navigation" aria-label="เมนูหลัก">
+        <a href="#story">เรื่องราว</a>
+        <a href="#spirits">ผลิตภัณฑ์</a>
+        <a href="#contact">ติดต่อ</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">DISTILLED IN SURIN, THAILAND</p>
+          <h1>Crafted from<br /><em>Thai rice.</em></h1>
+          <p class="lead">คราฟต์สปิริตที่นำคุณค่าของข้าวไทย วัตถุดิบท้องถิ่น และภูมิปัญญาการกลั่น มาถ่ายทอดเป็นรสชาติร่วมสมัย</p>
+          <div class="actions">
+            <a class="button button-primary" href="#spirits">ค้นพบสปิริตของเรา</a>
+            <a class="text-link" href="#story">อ่านเรื่องราว <span aria-hidden="true">↘</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="พื้นที่แสดงภาพผลิตภัณฑ์">
+          <img src="images/hero-bottles.jpg" alt="ผลิตภัณฑ์ Surin Craft Spirits" onerror="this.hidden=true; this.nextElementSibling.hidden=false" />
+          <div class="placeholder" hidden>
+            <span>ใส่ภาพที่</span>
+            <strong>images/hero-bottles.jpg</strong>
+          </div>
+          <span class="edition">SMALL BATCH<br />EST. 2023</span>
+        </div>
+      </section>
+
+      <section class="story section" id="story">
+        <p class="section-number">01 — OUR STORY</p>
+        <div>
+          <h2>จากวิศวกร<br />สู่คนทำสุรา</h2>
+          <p>Surin Craft Spirits ก่อตั้งในปี 2023 โดยทีมพ่อลูก อดีตวิศวกรปิโตรเคมีที่กลับบ้านเกิด พร้อมความตั้งใจยกระดับผลผลิตการเกษตร โดยเฉพาะข้าวหอมมะลิสุรินทร์ ให้กลายเป็นคราฟต์สปิริตที่มีเรื่องราวและมาตรฐาน</p>
+        </div>
+      </section>
+
+      <section class="section products" id="spirits">
+        <div class="section-heading">
+          <p class="section-number">02 — OUR SPIRITS</p>
+          <h2>One sip,<br />one story.</h2>
+        </div>
+        <div class="product-grid">
+          <article class="product-card light">
+            <span>01</span><h3>Hom Mali<br />Rice Spirit</h3><p>40% ABV</p>
+          </article>
+          <article class="product-card amber">
+            <span>02</span><h3>Fresh Sugarcane<br />Rum</h3><p>35% ABV</p>
+          </article>
+          <article class="product-card dark">
+            <span>03</span><h3>Hom Mali<br />Rice Gin</h3><p>40% ABV</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div><p class="section-number">03 — VISIT & CONTACT</p><h2>Come taste<br />the story.</h2></div>
+        <div class="contact-details">
+          <p>สุรินทร์ ประเทศไทย</p>
+          <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noreferrer">Facebook ↗</a>
+          <a href="mailto:hello@example.com">hello@example.com ↗</a>
+          <small>แก้ลิงก์และอีเมลจริงในไฟล์ index.html</small>
+        </div>
+      </section>
+    </main>
+
+    <footer><span>© <span id="year"></span> Surin Craft Spirits</span><span>PLEASE ENJOY RESPONSIBLY</span></footer>
+    <script src="script.js"></script>
+  </body>
+</html>

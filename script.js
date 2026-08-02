@@ -1,14 +1,2 @@
-const button = document.querySelector('.menu-button');
-const navigation = document.querySelector('#navigation');
-
-button.addEventListener('click', () => {
-  const isOpen = navigation.classList.toggle('open');
-  button.setAttribute('aria-expanded', String(isOpen));
-});
-
-navigation.addEventListener('click', () => {
-  navigation.classList.remove('open');
-  button.setAttribute('aria-expanded', 'false');
-});
-
-document.querySelector('#year').textContent = new Date().getFullYear();
+const menu=document.querySelector('.menu'),nav=document.querySelector('nav');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});nav.addEventListener('click',()=>nav.classList.remove('open'));
+const langs=document.querySelectorAll('.lang');function setLang(lang){document.documentElement.lang=lang;document.querySelectorAll('[data-th][data-en]').forEach(el=>el.textContent=el.dataset[lang]);langs.forEach(b=>b.classList.toggle('active',b.dataset.lang===lang));localStorage.setItem('scs-language-preference',lang)}langs.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));setLang(localStorage.getItem('scs-language-preference')||'en');document.querySelector('#year').textContent=new Date().getFullYear();

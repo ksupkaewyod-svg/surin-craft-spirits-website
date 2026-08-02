@@ -1,89 +1,43 @@
 <!doctype html>
-<html lang="th">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Surin Craft Spirits — คราฟต์สปิริตจากข้าวไทยและวัตถุดิบท้องถิ่นสุรินทร์" />
-    <title>Surin Craft Spirits</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Surin Craft Spirits หน้าแรก">
-        <span class="brand-mark">SCS</span>
-        <span>Surin Craft Spirits</span>
-      </a>
-      <button class="menu-button" aria-expanded="false" aria-controls="navigation">เมนู</button>
-      <nav id="navigation" aria-label="เมนูหลัก">
-        <a href="#story">เรื่องราว</a>
-        <a href="#spirits">ผลิตภัณฑ์</a>
-        <a href="#contact">ติดต่อ</a>
-      </nav>
-    </header>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Surin Craft Spirits — a creative craft distillery transforming Thai ingredients into spirits with character, balance and a sense of place.">
+  <title>Surin Craft Spirits — Creative Craft Distillery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><a class="wordmark" href="#top">SURIN <small>CRAFT SPIRITS</small></a><button class="menu" aria-expanded="false">MENU</button><nav><a href="#story" data-th="เรื่องราว" data-en="Story">Story</a><a href="#distillers" data-th="ผู้กลั่น" data-en="Distillers">Distillers</a><a href="#spirits" data-th="ผลิตภัณฑ์" data-en="Spirits">Spirits</a><a href="#collection" data-th="ของที่ระลึก" data-en="Collection">Collection</a><a href="#contact" data-th="ติดต่อ" data-en="Contact">Contact</a></nav><div class="langs"><button class="lang" data-lang="th">TH</button><i>/</i><button class="lang active" data-lang="en">EN</button></div></header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="overline">DISTILLED IN SURIN, THAILAND</p>
+        <h1 id="hero-title">CREATIVE<br>CRAFT<br>DISTILLERY</h1>
+        <span class="hero-rule" aria-hidden="true"></span>
+        <p class="motto">ONE SIP, ONE STORY</p>
+        <p class="hero-intro" data-th="เรานำวัตถุดิบท้องถิ่นคุณภาพและงานฝีมือที่สั่งสม มาสร้างสปิริตที่มีคาแรกเตอร์ สมดุล และสะท้อนถิ่นกำเนิด" data-en="Crafted in Surin, Thailand, we transform premium local ingredients and time-honoured artistry into spirits with character, balance and a sense of place.">Crafted in Surin, Thailand, we transform premium local ingredients and time-honoured artistry into spirits with character, balance and a sense of place.</p>
+        <a class="hero-cta" href="#spirits"><span aria-hidden="true">⌁</span><b data-th="ค้นพบสปิริตของเรา" data-en="Discover our spirits">Discover our spirits</b></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Elephant engraving, Surin temple landscape and copper pot still"></div>
+      <a class="hero-next" href="#spirits"><span>OUR SPIRITS</span><i>⌄</i></a>
+    </section>
 
-    <main id="top">
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow">DISTILLED IN SURIN, THAILAND</p>
-          <h1>Crafted from<br /><em>Thai rice.</em></h1>
-          <p class="lead">คราฟต์สปิริตที่นำคุณค่าของข้าวไทย วัตถุดิบท้องถิ่น และภูมิปัญญาการกลั่น มาถ่ายทอดเป็นรสชาติร่วมสมัย</p>
-          <div class="actions">
-            <a class="button button-primary" href="#spirits">ค้นพบสปิริตของเรา</a>
-            <a class="text-link" href="#story">อ่านเรื่องราว <span aria-hidden="true">↘</span></a>
-          </div>
-        </div>
-        <div class="hero-art" aria-label="พื้นที่แสดงภาพผลิตภัณฑ์">
-          <img src="images/hero-bottles.jpg" alt="ผลิตภัณฑ์ Surin Craft Spirits" onerror="this.hidden=true; this.nextElementSibling.hidden=false" />
-          <div class="placeholder" hidden>
-            <span>ใส่ภาพที่</span>
-            <strong>images/hero-bottles.jpg</strong>
-          </div>
-          <span class="edition">SMALL BATCH<br />EST. 2023</span>
-        </div>
-      </section>
+    <section class="story section" id="story"><div class="chapter"><span>CHAPTER 01</span><b data-th="เรื่องราวของเรา" data-en="Our story">เรื่องราวของเรา</b></div><div class="story-copy"><p class="eyebrow">OUR STORY</p><h2 data-th="คราฟต์สปิริตที่ถ่ายทอดเรื่องราวของสุรินทร์" data-en="Craft spirits that tell the story of Surin.">คราฟต์สปิริตที่ถ่ายทอดเรื่องราวของสุรินทร์</h2><div class="copy-columns"><p data-th="Surin Craft Spirits ก่อตั้งขึ้นในปี 2023 ที่จังหวัดสุรินทร์ จากความตั้งใจที่จะสร้างคราฟต์สปิริตคุณภาพ โดยใช้วัตถุดิบท้องถิ่นที่สะท้อนเอกลักษณ์ของพื้นที่" data-en="Surin Craft Spirits was founded in 2023 in Surin with a commitment to create quality craft spirits from local ingredients that express the identity of our home.">Surin Craft Spirits ก่อตั้งขึ้นในปี 2023 ที่จังหวัดสุรินทร์ จากความตั้งใจที่จะสร้างคราฟต์สปิริตคุณภาพ โดยใช้วัตถุดิบท้องถิ่นที่สะท้อนเอกลักษณ์ของพื้นที่</p><p data-th="เราให้ความสำคัญกับทุกขั้นตอน ตั้งแต่การคัดเลือกวัตถุดิบ การหมัก การกลั่นด้วยหม้อกลั่นทองแดง ไปจนถึงการพัฒนาสูตร เพื่อให้ได้รสชาติที่สะอาด บาลานซ์ และมีความเป็นตัวเอง" data-en="We care for every step—from ingredient selection and fermentation to copper pot distillation and recipe development—to achieve a clean, balanced and distinctive character.">เราให้ความสำคัญกับทุกขั้นตอน ตั้งแต่การคัดเลือกวัตถุดิบ การหมัก การกลั่นด้วยหม้อกลั่นทองแดง ไปจนถึงการพัฒนาสูตร เพื่อให้ได้รสชาติที่สะอาด บาลานซ์ และมีความเป็นตัวเอง</p></div><blockquote data-th="ไม่ใช่เพียงเครื่องดื่ม แต่เป็นเรื่องราวของสุรินทร์ ผ่านวัตถุดิบ ผู้คน และงานฝีมือในทุกขวด" data-en="More than a drink—Surin's story, told through ingredients, people and craftsmanship in every bottle.">ไม่ใช่เพียงเครื่องดื่ม แต่เป็นเรื่องราวของสุรินทร์ ผ่านวัตถุดิบ ผู้คน และงานฝีมือในทุกขวด</blockquote></div><figure class="catalog-image"><img src="images/our-story.png" alt="Surin Craft Spirits story and distillers"></figure></section>
 
-      <section class="story section" id="story">
-        <p class="section-number">01 — OUR STORY</p>
-        <div>
-          <h2>จากวิศวกร<br />สู่คนทำสุรา</h2>
-          <p>Surin Craft Spirits ก่อตั้งในปี 2023 โดยทีมพ่อลูก อดีตวิศวกรปิโตรเคมีที่กลับบ้านเกิด พร้อมความตั้งใจยกระดับผลผลิตการเกษตร โดยเฉพาะข้าวหอมมะลิสุรินทร์ ให้กลายเป็นคราฟต์สปิริตที่มีเรื่องราวและมาตรฐาน</p>
-        </div>
-      </section>
+    <section class="distillers section ink" id="distillers"><div class="chapter"><span>CHAPTER 02</span><b data-th="ผู้กลั่นของเรา" data-en="Our distillers">ผู้กลั่นของเรา</b></div><div class="distiller-intro"><p class="eyebrow">OUR DISTILLERS</p><h2 data-th="สองพ่อลูก หนึ่งความตั้งใจ" data-en="Father and son. One shared purpose.">สองพ่อลูก<br>หนึ่งความตั้งใจ</h2><p data-th="ผู้หลงใหลในศาสตร์การกลั่น นำประสบการณ์ด้านวิศวกรรมและการควบคุมกระบวนการผลิต มาผสานกับความตั้งใจในการสร้างคราฟต์สปิริตที่มีคุณภาพและเอกลักษณ์ของสุรินทร์" data-en="A father-and-son team bringing engineering and process-control experience together with a passion for distinctive craft spirits rooted in Surin.">ผู้หลงใหลในศาสตร์การกลั่น นำประสบการณ์ด้านวิศวกรรมและการควบคุมกระบวนการผลิต มาผสานกับความตั้งใจในการสร้างคราฟต์สปิริตที่มีคุณภาพและเอกลักษณ์ของสุรินทร์</p></div><div class="people"><article><span class="portrait monogram">KS</span><h3>KITIPONG SUPKAEWYOD</h3><b>FOUNDER, DISTILLER</b><p data-th="ผู้ก่อตั้งและดูแลกระบวนการกลั่น การพัฒนาสูตร และการผลิตทั้งหมด ด้วยความใส่ใจในรายละเอียดและคุณภาพในทุกขั้นตอน" data-en="Founder overseeing distillation, recipe development and production with close attention to quality at every step.">ผู้ก่อตั้งและดูแลกระบวนการกลั่น การพัฒนาสูตร และการผลิตทั้งหมด ด้วยความใส่ใจในรายละเอียดและคุณภาพในทุกขั้นตอน</p></article><article><span class="portrait monogram">KS</span><h3>KIAT SUPKAEWYOD</h3><b>DISTILLER, MASTER BLENDER</b><p data-th="ดูแลการกลั่น การควบคุมคุณภาพ และการคัดเลือกวัตถุดิบ เพื่อให้ได้รสชาติที่สะอาด สมดุล และคงเอกลักษณ์ของวัตถุดิบท้องถิ่น" data-en="Responsible for distillation, quality control and ingredient selection to preserve balance and local character.">ดูแลการกลั่น การควบคุมคุณภาพ และการคัดเลือกวัตถุดิบ เพื่อให้ได้รสชาติที่สะอาด สมดุล และคงเอกลักษณ์ของวัตถุดิบท้องถิ่น</p></article></div></section>
 
-      <section class="section products" id="spirits">
-        <div class="section-heading">
-          <p class="section-number">02 — OUR SPIRITS</p>
-          <h2>One sip,<br />one story.</h2>
-        </div>
-        <div class="product-grid">
-          <article class="product-card light">
-            <span>01</span><h3>Hom Mali<br />Rice Spirit</h3><p>40% ABV</p>
-          </article>
-          <article class="product-card amber">
-            <span>02</span><h3>Fresh Sugarcane<br />Rum</h3><p>35% ABV</p>
-          </article>
-          <article class="product-card dark">
-            <span>03</span><h3>Hom Mali<br />Rice Gin</h3><p>40% ABV</p>
-          </article>
-        </div>
-      </section>
+    <section class="spirits section" id="spirits"><div class="chapter"><span>CHAPTER 03</span><b data-th="สปิริตของเรา" data-en="Our spirits">สปิริตของเรา</b></div><div class="section-title"><p class="eyebrow">OUR SPIRITS</p><h2 data-th="สามรสชาติ สามเรื่องราวจากวัตถุดิบไทย" data-en="Three expressions. Three stories from Thai ingredients.">สามรสชาติ<br>สามเรื่องราวจากวัตถุดิบไทย</h2></div><div class="spirit-grid">
+      <article><i>01</i><h3>BOTANICALS<br>HOM MALI RICE SPIRIT</h3><strong>40% ALC./VOL. · 750 ML</strong><p data-th="ไรซ์สปิริตจากข้าวหอมมะลิสุรินทร์ ผสานสมุนไพรและพฤกษชาติไทย เช่น ตะไคร้ ผิวมะกรูด มะลิ และลูกผักชี กลั่นแบบล็อตเล็ก ให้กลิ่นซิตรัส ดอกไม้ และสมุนไพร" data-en="A botanical rice spirit from Surin Hom Mali rice, infused with Thai botanicals including lemongrass, kaffir lime peel, jasmine and coriander. Small-batch distilled with citrus, floral and herbal notes.">ไรซ์สปิริตจากข้าวหอมมะลิสุรินทร์ ผสานสมุนไพรและพฤกษชาติไทย เช่น ตะไคร้ ผิวมะกรูด มะลิ และลูกผักชี กลั่นแบบล็อตเล็ก ให้กลิ่นซิตรัส ดอกไม้ และสมุนไพร</p><dl><div><dt>INGREDIENT</dt><dd data-th="ข้าวหอมมะลิและพฤกษชาติไทย" data-en="Hom Mali rice & Thai botanicals">ข้าวหอมมะลิและพฤกษชาติไทย</dd></div><div><dt>SERVE</dt><dd>Gin & Tonic / Cocktails</dd></div></dl></article>
+      <article><i>02</i><h3>FRESH<br>SUGARCANE RUM</h3><strong>35% ALC./VOL. · 750 ML</strong><p data-th="รัมจากน้ำอ้อยสด เก็บความหวานตามธรรมชาติและสัมผัสที่นุ่มสะอาด เหมาะสำหรับค็อกเทลทรอปิคอล ผสมโซดา ดื่มออนไอซ์ หรือจิบง่าย ๆ" data-en="Made from freshly harvested sugarcane juice to retain its natural sweetness and smooth character. Clean, light and ideal for tropical cocktails, soda, on the rocks or easy sipping.">รัมจากน้ำอ้อยสด เก็บความหวานตามธรรมชาติและสัมผัสที่นุ่มสะอาด เหมาะสำหรับค็อกเทลทรอปิคอล ผสมโซดา ดื่มออนไอซ์ หรือจิบง่าย ๆ</p><dl><div><dt>INGREDIENT</dt><dd data-th="น้ำอ้อยสด" data-en="Fresh sugarcane juice">น้ำอ้อยสด</dd></div><div><dt>SERVE</dt><dd>Cocktails / Soda / Rocks</dd></div></dl></article>
+      <article><i>03</i><h3>WHITE SPIRIT<br><small>DISTILLED FROM JASMINE RICE</small></h3><strong>40% ALC./VOL. · 750 ML</strong><p data-th="ไวท์สปิริตจากข้าวหอมมะลิ สะอาด นุ่ม และใช้งานได้หลากหลาย เหมาะเป็นเบสสำหรับการอินฟิวส์ ค็อกเทล มิกเซอร์ หรือสร้างสรรค์สูตรของคุณเอง" data-en="A clean, versatile white spirit distilled from jasmine rice. Neutral and smooth—an ideal base for infusions, cocktails, mixers or your own creations.">ไวท์สปิริตจากข้าวหอมมะลิ สะอาด นุ่ม และใช้งานได้หลากหลาย เหมาะเป็นเบสสำหรับการอินฟิวส์ ค็อกเทล มิกเซอร์ หรือสร้างสรรค์สูตรของคุณเอง</p><dl><div><dt>INGREDIENT</dt><dd data-th="ข้าวหอมมะลิ" data-en="Jasmine rice">ข้าวหอมมะลิ</dd></div><div><dt>SERVE</dt><dd>Cocktails / Mixers / Infusions</dd></div></dl></article>
+    </div><details class="catalog"><summary data-th="เปิดดูแคตตาล็อกผลิตภัณฑ์ต้นฉบับ" data-en="View original spirits catalog">เปิดดูแคตตาล็อกผลิตภัณฑ์ต้นฉบับ</summary><img src="images/our-spirits.png" alt="Original Surin Craft Spirits product catalog"></details></section>
 
-      <section class="contact section" id="contact">
-        <div><p class="section-number">03 — VISIT & CONTACT</p><h2>Come taste<br />the story.</h2></div>
-        <div class="contact-details">
-          <p>สุรินทร์ ประเทศไทย</p>
-          <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a>
-          <a href="https://www.facebook.com/" target="_blank" rel="noreferrer">Facebook ↗</a>
-          <a href="mailto:hello@example.com">hello@example.com ↗</a>
-          <small>แก้ลิงก์และอีเมลจริงในไฟล์ index.html</small>
-        </div>
-      </section>
-    </main>
+    <section class="collection section parchment" id="collection"><div class="chapter"><span>CHAPTER 04</span><b data-th="คราฟต์คอลเลกชัน" data-en="Craft collection">คราฟต์คอลเลกชัน</b></div><div class="section-title centered"><p class="eyebrow">CRAFT COLLECTION</p><h2 data-th="ของที่ระลึก จากแรงบันดาลใจจากสุรินทร์" data-en="Souvenirs inspired by Surin.">ของที่ระลึก<br>จากแรงบันดาลใจจากสุรินทร์</h2></div><div class="collection-grid"><article class="featured"><h3>SILK WRAP BOTTLE</h3><b data-th="ขวดสุราห่อผ้าไหมสุรินทร์คราฟต์" data-en="Limited bottle wrapped in Surin silk">ขวดสุราห่อผ้าไหมสุรินทร์คราฟต์</b><p data-th="ขวดสุราดีไซน์พิเศษพันด้วยผ้าไหมทอมือจากสุรินทร์ ทุกผืนมีเอกลักษณ์เฉพาะตัว สะท้อนศิลปะ วัฒนธรรม และความภาคภูมิใจของท้องถิ่น" data-en="A special bottle wrapped in handwoven Surin silk. Every piece is unique, expressing local art, culture and pride.">ขวดสุราดีไซน์พิเศษพันด้วยผ้าไหมทอมือจากสุรินทร์ ทุกผืนมีเอกลักษณ์เฉพาะตัว สะท้อนศิลปะ วัฒนธรรม และความภาคภูมิใจของท้องถิ่น</p><span>MATERIAL · HANDWOVEN SILK</span></article><article><h3>HIP FLASK</h3><b data-th="ขวดใส่สุราพกพา" data-en="Portable spirit flask">ขวดใส่สุราพกพา</b><p data-th="ขนาดกะทัดรัด พกพาสะดวก สแตนเลสคุณภาพสูง" data-en="Compact and convenient in quality stainless steel.">ขนาดกะทัดรัด พกพาสะดวก สแตนเลสคุณภาพสูง</p><span>STAINLESS STEEL · 6 OZ</span></article><article><h3>TOTE BAG</h3><b data-th="กระเป๋าผ้าแคนวาส" data-en="Canvas tote bag">กระเป๋าผ้าแคนวาส</b><p data-th="ผ้าแคนวาสหนา ทนทาน ช่องใส่ iPad และช่องซิป สะพายไหล่ได้" data-en="Durable canvas with iPad pocket, zipped compartment and shoulder strap.">ผ้าแคนวาสหนา ทนทาน ช่องใส่ iPad และช่องซิป สะพายไหล่ได้</p><span>CANVAS & PU LEATHER</span></article><article><h3>KEY CHAIN</h3><b data-th="พวงกุญแจสุรินทร์คราฟต์" data-en="Surin Craft key chain">พวงกุญแจสุรินทร์คราฟต์</b><p data-th="ดีไซน์ทรงช้าง ของที่ระลึกสุดประทับใจ พกพาง่าย ใช้งานได้จริง" data-en="Elephant-inspired, memorable, compact and practical.">ดีไซน์ทรงช้าง ของที่ระลึกสุดประทับใจ พกพาง่าย ใช้งานได้จริง</p><span>ZINC ALLOY · 4 × 4.5 CM</span></article></div><details class="catalog"><summary data-th="เปิดดูแคตตาล็อกของที่ระลึกต้นฉบับ" data-en="View original collection catalog">เปิดดูแคตตาล็อกของที่ระลึกต้นฉบับ</summary><img src="images/craft-collection.png" alt="Original Surin Craft Spirits craft collection catalog"></details></section>
 
-    <footer><span>© <span id="year"></span> Surin Craft Spirits</span><span>PLEASE ENJOY RESPONSIBLY</span></footer>
-    <script src="script.js"></script>
-  </body>
-</html>
+    <section class="contact section ink" id="contact"><div><p class="eyebrow">VISIT · TASTE · CONNECT</p><h2 data-th="ทุกแก้วมีเรื่องราว เริ่มต้นที่สุรินทร์" data-en="Every sip has a story. Ours begins in Surin.">Every sip has a story.<br>Ours begins in Surin.</h2></div><div class="contact-links"><p>SURIN, THAILAND</p><a href="https://www.facebook.com/surincraftspirits" target="_blank" rel="noreferrer">FACEBOOK ↗</a><a href="https://www.instagram.com/surin.craft.spirits" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><a href="mailto:k.supkaewyod@gmail.com">K.SUPKAEWYOD@GMAIL.COM ↗</a><a href="tel:+66979246778">+66 97 924 6778 ↗</a></div></section>
+  </main>
+  <footer><span>SURIN CRAFT SPIRITS</span><span>ONE SIP, ONE STORY</span><span>© <i id="year"></i> · ENJOY RESPONSIBLY</span></footer>
+  <script src="script.js"></script>
+</body></html>

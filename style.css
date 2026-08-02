@@ -1,66 +1,25 @@
-:root { --ink:#171814; --cream:#eee9de; --paper:#f7f4ed; --gold:#a86d31; --line:rgba(23,24,20,.18); }
-* { box-sizing:border-box; }
-html { scroll-behavior:smooth; }
-body { margin:0; background:var(--paper); color:var(--ink); font-family:"IBM Plex Sans Thai",sans-serif; }
-a { color:inherit; text-decoration:none; }
-.site-header { min-height:88px; display:flex; align-items:center; justify-content:space-between; padding:0 5vw; border-bottom:1px solid var(--line); position:relative; z-index:5; }
-.brand { display:flex; gap:14px; align-items:center; font-weight:600; letter-spacing:.02em; }
-.brand-mark { width:38px; height:38px; display:grid; place-items:center; border:1px solid; border-radius:50%; font-family:"Playfair Display",serif; font-size:12px; }
-nav { display:flex; gap:34px; font-size:14px; }
-nav a:hover { color:var(--gold); }
-.menu-button { display:none; background:none; border:1px solid var(--line); padding:8px 12px; font:inherit; }
-.hero { min-height:calc(100vh - 88px); display:grid; grid-template-columns:1.08fr .92fr; }
-.hero-copy { padding:clamp(70px,9vw,140px) 7vw 70px 8vw; display:flex; flex-direction:column; justify-content:center; }
-.eyebrow,.section-number { font-size:11px; letter-spacing:.18em; font-weight:600; }
-h1,h2,h3 { font-family:"Playfair Display",serif; font-weight:500; margin:0; line-height:.94; }
-h1 { font-size:clamp(64px,8vw,126px); letter-spacing:-.055em; }
-h1 em { color:var(--gold); font-weight:500; }
-.lead { max-width:590px; font-size:clamp(17px,1.35vw,21px); line-height:1.8; font-weight:300; margin:36px 0; }
-.actions { display:flex; align-items:center; gap:30px; }
-.button { padding:15px 23px; font-size:14px; }
-.button-primary { background:var(--ink); color:white; }
-.button-primary:hover { background:var(--gold); }
-.text-link { font-size:14px; border-bottom:1px solid; padding-bottom:4px; }
-.hero-art { position:relative; background:linear-gradient(145deg,#b47b42,#805027 58%,#432a1c); overflow:hidden; min-height:540px; }
-.hero-art img { width:100%; height:100%; object-fit:cover; display:block; }
-.placeholder { position:absolute; inset:0; display:grid; place-content:center; text-align:center; gap:8px; color:#f8ebd6; opacity:.85; }
-.placeholder strong { font-family:monospace; font-size:13px; }
-.edition { position:absolute; right:28px; bottom:25px; color:white; font-size:10px; letter-spacing:.2em; line-height:1.6; }
-.section { padding:clamp(80px,11vw,170px) 8vw; border-top:1px solid var(--line); }
-.story { display:grid; grid-template-columns:1fr 2fr; gap:8vw; }
-.story h2,.section-heading h2,.contact h2 { font-size:clamp(52px,6vw,92px); letter-spacing:-.04em; }
-.story p:not(.section-number) { max-width:700px; font-size:clamp(18px,1.7vw,25px); line-height:1.8; margin:44px 0 0; font-weight:300; }
-.products { background:var(--cream); }
-.section-heading { display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:65px; }
-.product-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
-.product-card { aspect-ratio:3/4; padding:28px; display:flex; flex-direction:column; justify-content:space-between; transition:transform .25s ease; }
-.product-card:hover { transform:translateY(-7px); }
-.product-card span,.product-card p { font-size:11px; letter-spacing:.15em; }
-.product-card h3 { font-size:clamp(30px,3vw,49px); line-height:1.05; }
-.product-card.light { background:#d9d0bc; }
-.product-card.amber { background:#a76b30; color:white; }
-.product-card.dark { background:#1d211e; color:#e9e4d9; }
-.contact { display:grid; grid-template-columns:1.5fr 1fr; gap:8vw; background:var(--ink); color:#eee9de; }
-.contact .section-number { margin-bottom:60px; }
-.contact-details { display:flex; flex-direction:column; gap:18px; justify-content:flex-end; font-size:18px; }
-.contact-details a { border-bottom:1px solid rgba(255,255,255,.25); padding-bottom:12px; }
-.contact-details a:hover { color:#cf995d; }
-.contact-details small { opacity:.55; font-size:12px; }
-footer { background:var(--ink); color:#eee9de; border-top:1px solid rgba(255,255,255,.15); padding:30px 8vw; display:flex; justify-content:space-between; font-size:10px; letter-spacing:.13em; }
-@media (max-width:800px) {
-  .site-header { min-height:72px; }
-  .menu-button { display:block; }
-  nav { display:none; position:absolute; top:72px; left:0; right:0; padding:25px 5vw; background:var(--paper); border-bottom:1px solid var(--line); flex-direction:column; gap:18px; }
-  nav.open { display:flex; }
-  .hero { grid-template-columns:1fr; }
-  .hero-copy { min-height:70vh; padding:80px 7vw 65px; }
-  .hero-art { min-height:65vh; }
-  .story,.contact { grid-template-columns:1fr; }
-  .story { gap:45px; }
-  .section-heading { display:block; }
-  .section-heading h2 { margin-top:35px; }
-  .product-grid { grid-template-columns:1fr; }
-  .product-card { aspect-ratio:4/3; }
-  footer { gap:20px; flex-direction:column; }
-}
-@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .product-card { transition:none; } }
+:root{--paper:#eee0bd;--ivory:#f7f1e3;--brown:#54351f;--gold:#a4772e;--ink:#24190f;--line:rgba(84,53,31,.35)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:"IBM Plex Sans Thai",sans-serif}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#8a6331 .45px,transparent .6px);background-size:5px 5px}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}header{height:78px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 4vw;border-bottom:1px solid var(--line);background:rgba(247,241,227,.94);position:relative;z-index:20}.wordmark{font:30px "Libre Caslon Display",serif;letter-spacing:.08em}.wordmark small{font:10px "IBM Plex Sans Thai",sans-serif;display:block;letter-spacing:.25em}nav{display:flex;gap:28px;font-size:12px;letter-spacing:.07em}nav a:hover{color:var(--gold)}.langs{justify-self:end;font-size:11px}.lang{border:0;background:none;padding:8px;opacity:.45;cursor:pointer}.lang.active{opacity:1;border-bottom:1px solid}.langs i{font-style:normal;opacity:.4}.menu{display:none}.hero{min-height:calc(100vh - 78px);background:#d9bc7f;padding:28px}.hero-frame{min-height:calc(100vh - 134px);border:3px double var(--brown);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:45px;position:relative;background:linear-gradient(rgba(238,224,189,.55),rgba(238,224,189,.55)),url(images/heritage-cover.png) center/cover}.overline,.motto,.eyebrow{font-size:11px;letter-spacing:.25em;font-weight:500}.hero h1{font:clamp(65px,12vw,170px)/.75 "Libre Caslon Display",serif;letter-spacing:.07em;margin:35px 0 20px;color:#7b5522;text-shadow:0 1px #fff}.hero h1 small{display:block;font:clamp(18px,2.5vw,36px)/1 "IBM Plex Sans Thai",sans-serif;letter-spacing:.25em}.hero-elephant{width:min(310px,48vw);height:310px;overflow:hidden;border-radius:50%;border:1px solid var(--line);background:var(--paper)}.hero-elephant img{width:100%;height:100%;object-fit:cover;object-position:center 63%;transform:scale(1.55)}.motto{margin:28px 0}.scroll{font-size:12px;border-bottom:1px solid;padding-bottom:5px}.section{padding:clamp(80px,10vw,150px) 7vw;border-top:1px solid var(--line);position:relative}.chapter{display:flex;align-items:center;gap:18px;font-size:10px;letter-spacing:.18em;margin-bottom:65px}.chapter:after{content:"";height:1px;background:var(--line);flex:1}.chapter b{font-weight:400}.story{display:grid;grid-template-columns:.55fr 1.1fr .85fr;gap:5vw}.story .chapter{grid-column:1/-1}.story-copy h2,.section-title h2,.distiller-intro h2,.contact h2{font:clamp(45px,5.5vw,85px)/1.05 "Libre Caslon Display",serif;margin:25px 0 45px;color:var(--brown)}.copy-columns{display:grid;grid-template-columns:1fr 1fr;gap:35px}.copy-columns p,.story blockquote,.distiller-intro>p,.people p,.spirit-grid p,.collection-grid p{font-size:15px;line-height:1.8;font-weight:300}.story blockquote{margin:40px 0 0;padding:25px 0;border-top:1px solid var(--line);font-size:20px;color:var(--brown)}.catalog-image{margin:0;border:1px solid var(--line);align-self:start}.catalog-image img{width:100%;display:block}.ink{background:#251b13;color:#eadfca}.ink .chapter:after,.ink .people article,.ink .contact-links a{border-color:rgba(255,255,255,.2)}.ink .chapter:after{background:rgba(255,255,255,.2)}.ink h2{color:#eadfca}.distillers{display:grid;grid-template-columns:.7fr 1fr 1.4fr;gap:5vw}.distillers .chapter{grid-column:1/-1}.distiller-intro>p{max-width:540px}.people{display:grid;grid-template-columns:1fr 1fr;gap:25px}.people article{border-top:1px solid;padding-top:25px}.portrait{display:grid;place-items:center;width:100%;aspect-ratio:1;background:#c7a76f;color:#372616;font:70px "Libre Caslon Display",serif;margin-bottom:25px}.people h3{font:25px "Libre Caslon Display",serif;margin:0 0 8px}.people b{font-size:10px;letter-spacing:.13em;color:#c79b55}.spirits .chapter,.collection .chapter{margin-bottom:90px}.section-title{max-width:980px;margin-bottom:70px}.spirit-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.spirit-grid article{padding:36px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:570px;display:flex;flex-direction:column}.spirit-grid i{font:52px "Libre Caslon Display",serif;color:var(--gold)}.spirit-grid h3{font:35px/1.05 "Libre Caslon Display",serif;margin:45px 0 12px}.spirit-grid h3 small{font-size:17px}.spirit-grid strong{font-size:11px;letter-spacing:.12em;color:var(--gold)}.spirit-grid dl{margin-top:auto;border-top:1px solid var(--line);padding-top:20px}.spirit-grid dl div{margin:13px 0}.spirit-grid dt{font:13px "Libre Caslon Display",serif}.spirit-grid dd{font-size:12px;margin:3px 0}.catalog{margin-top:50px;border:1px solid var(--line)}.catalog summary{padding:18px 22px;cursor:pointer;font-size:13px;letter-spacing:.08em}.catalog img{width:100%;max-width:920px;display:block;margin:20px auto}.parchment{background:#e7d2a3}.centered{text-align:center;margin-left:auto;margin-right:auto}.collection-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.collection-grid article{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:35px;min-height:300px}.collection-grid .featured{grid-column:span 3;min-height:350px;background:linear-gradient(90deg,rgba(255,255,255,.3),transparent)}.collection-grid h3{font:35px "Libre Caslon Display",serif;margin:0 0 10px}.collection-grid b{font-size:16px}.collection-grid span{font-size:10px;letter-spacing:.13em}.contact{display:grid;grid-template-columns:1.4fr .6fr;gap:8vw}.contact-links{display:flex;flex-direction:column;gap:20px;justify-content:flex-end}.contact-links a{padding:12px 0;border-bottom:1px solid;font-size:13px}.contact-links small{opacity:.55}footer{background:#17110d;color:#eadfca;display:flex;justify-content:space-between;gap:25px;padding:32px 5vw;font-size:9px;letter-spacing:.16em}footer i{font-style:normal}
+@media(max-width:900px){header{height:70px;grid-template-columns:1fr auto auto}.wordmark{font-size:23px}.menu{display:block;border:1px solid var(--line);background:none;padding:8px 11px;font-size:10px}nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--ivory);padding:25px;flex-direction:column}nav.open{display:flex}.hero{padding:12px}.hero-frame{min-height:calc(100vh - 94px);padding:30px 14px}.hero-elephant{height:220px}.story,.distillers{grid-template-columns:1fr}.story .chapter,.distillers .chapter{grid-column:auto}.catalog-image{max-width:620px}.people{margin-top:30px}.spirit-grid{grid-template-columns:1fr}.spirit-grid article{min-height:auto}.collection-grid{grid-template-columns:1fr}.collection-grid .featured{grid-column:auto}.contact{grid-template-columns:1fr}.section{padding-left:6vw;padding-right:6vw}}
+@media(max-width:600px){.langs i{display:none}.lang{padding:5px}.copy-columns,.people{grid-template-columns:1fr}.hero h1{font-size:60px}.hero-elephant{width:190px;height:190px}.chapter{margin-bottom:45px}.story-copy h2,.section-title h2,.distiller-intro h2,.contact h2{font-size:45px}.spirit-grid h3{font-size:31px}footer{flex-direction:column}}
+
+/* Heritage Modern redesign */
+:root{--paper:#f3e7cd;--ivory:#fff9ed;--brown:#54351f;--gold:#a87832;--copper:#b56c36;--ink:#24160f;--line:rgba(84,53,31,.28)}
+.hero{min-height:calc(100vh - 78px);padding:0;position:relative;display:grid;grid-template-columns:40% 60%;overflow:hidden;background:var(--paper);border-bottom:1px solid var(--gold)}
+.hero:before{content:"";position:absolute;inset:0;opacity:.2;pointer-events:none;background-image:radial-gradient(#8f6733 .45px,transparent .65px);background-size:5px 5px}
+.hero-copy{position:relative;z-index:3;display:flex;flex-direction:column;justify-content:center;padding:70px 2vw 125px 5.2vw;text-align:left;align-items:flex-start}
+.overline{display:flex;align-items:center;gap:16px;color:var(--gold);white-space:nowrap}
+.overline:before,.overline:after{content:"";height:1px;background:var(--gold);width:38px}
+.hero h1{font:clamp(64px,6.9vw,112px)/.83 "Libre Caslon Display",serif;letter-spacing:-.025em;margin:35px 0 25px;color:var(--ink);text-shadow:none}
+.hero-rule{width:75%;height:1px;background:linear-gradient(90deg,var(--gold) 0 48%,transparent 48% 52%,var(--gold) 52%);position:relative}
+.hero-rule:after{content:"◆";position:absolute;left:49%;top:-8px;color:var(--gold);font-size:10px}
+.hero .motto{font-family:"Libre Caslon Display",serif;font-size:18px;color:var(--gold);margin:27px 0 16px}
+.hero-intro{font-size:15px;line-height:1.85;max-width:510px;margin:0 0 28px}
+.hero-cta{display:flex;align-items:center;gap:15px;background:var(--gold);color:var(--ivory);padding:18px 26px;border:3px double var(--ivory);outline:1px solid var(--gold);transition:.25s}
+.hero-cta:hover{background:var(--ink);outline-color:var(--ink);transform:translateY(-2px)}
+.hero-cta b{font:20px "Libre Caslon Display",serif}
+.hero-art{position:relative;z-index:2;background:url(images/heritage-hero-art.png) center/cover no-repeat;min-height:760px}
+.hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--paper),transparent 14%);pointer-events:none}
+.hero-next{position:absolute;z-index:5;bottom:0;left:34%;right:34%;height:70px;background:var(--ivory);border:1px solid var(--gold);border-bottom:0;border-radius:55% 55% 0 0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--gold);font-size:10px;letter-spacing:.26em}
+.hero-next i{font-style:normal;font-size:18px;line-height:1}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:auto}.hero-copy{padding:70px 7vw 55px}.hero h1{font-size:clamp(60px,15vw,92px)}.hero-art{min-height:62vh;background-position:center}.hero-art:after{background:linear-gradient(180deg,var(--paper),transparent 18%)}.hero-next{left:20%;right:20%;height:58px}}
+@media(max-width:600px){.overline{font-size:9px}.overline:before,.overline:after{width:18px}.hero h1{font-size:58px}.hero-art{min-height:50vh}.hero-intro{font-size:14px}.hero-cta b{font-size:18px}}
